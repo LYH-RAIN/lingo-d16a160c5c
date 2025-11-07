@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* 自定义样式 */
+.baidu-logo {
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
